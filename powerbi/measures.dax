@@ -1,0 +1,214 @@
+/* ============================================================================
+   POWER BI DAX MEASURES — BREAST CANCER ANALYSIS, AWARENESS & ML PROJECT
+   IMPORTANT: WDBC diagnostic classification tables and population-level
+   real-world statistics are kept strictly separate.
+   ============================================================================ */
+
+/* --- 1. WDBC CASE & DIAGNOSIS KPIs (from wdbc_cases) --- */
+
+Total Cases =
+COUNTROWS ( wdbc_cases )
+
+Benign Cases =
+CALCULATE (
+    COUNTROWS ( wdbc_cases ),
+    wdbc_cases[diagnosis_label] = "Benign"
+)
+
+Malignant Cases =
+CALCULATE (
+    COUNTROWS ( wdbc_cases ),
+    wdbc_cases[diagnosis_label] = "Malignant"
+)
+
+Benign Percentage =
+DIVIDE ( [Benign Cases], [Total Cases], 0 )
+
+Malignant Percentage =
+DIVIDE ( [Malignant Cases], [Total Cases], 0 )
+
+Avg Radius Mean =
+AVERAGE ( wdbc_cases[radius_mean] )
+
+Avg Area Mean =
+AVERAGE ( wdbc_cases[area_mean] )
+
+Avg Concave Points Mean =
+AVERAGE ( wdbc_cases[concave_points_mean] )
+
+
+/* --- 2. WDBC FEATURE-WISE MEASURES (from feature_summary) --- */
+
+Avg Benign Feature Value =
+AVERAGE ( feature_summary[benign_mean] )
+
+Avg Malignant Feature Value =
+AVERAGE ( feature_summary[malignant_mean] )
+
+Feature Mean Gap =
+[Avg Malignant Feature Value] - [Avg Benign Feature Value]
+
+Max Target Correlation =
+MAX ( feature_summary[correlation_with_target] )
+
+
+/* --- 3. WDBC ML MODEL PERFORMANCE MEASURES (from model_performance) --- */
+
+Selected Model Accuracy =
+AVERAGE ( model_performance[Accuracy] )
+
+Selected Model Precision =
+AVERAGE ( model_performance[Precision] )
+
+Selected Model Recall =
+AVERAGE ( model_performance[Recall] )
+
+Selected Model F1 Score =
+AVERAGE ( model_performance[F1_Score] )
+
+Selected Model ROC AUC =
+AVERAGE ( model_performance[ROC_AUC] )
+
+Best Model Accuracy =
+MAX ( model_performance[Accuracy] )
+
+Best Model Name =
+VAR TopAccuracy = [Best Model Accuracy]
+RETURN
+CALCULATE (
+    FIRSTNONBLANK ( model_performance[Model], 1 ),
+    FILTER ( model_performance, model_performance[Accuracy] = TopAccuracy )
+)
+
+
+/* --- 4. WDBC TEST PREDICTIONS & CONFUSION MATRIX --- */
+
+Test Prediction Count =
+COUNTROWS ( test_predictions )
+
+Correct Test Predictions =
+CALCULATE (
+    COUNTROWS ( test_predictions ),
+    test_predictions[Is_Correct] = 1
+)
+
+Dynamic Test Accuracy =
+DIVIDE ( [Correct Test Predictions], [Test Prediction Count], 0 )
+
+Avg Malignant Probability =
+AVERAGE ( test_predictions[Malignant_Probability] )
+
+Confusion Matrix Count =
+SUM ( confusion_matrix_long[Case_Count] )
+
+
+/* --- 5. REAL-WORLD EPIDEMIOLOGICAL MEASURES (SEER & WHO/OWID — SEPARATED) --- */
+
+Latest SEER Incidence Year =
+CALCULATE (
+    MAX ( real_world_seer_trends[Year] ),
+    NOT ISBLANK ( real_world_seer_trends[Incidence_SEER8_Observed] )
+)
+
+Latest SEER Incidence Rate =
+VAR MaxYear = [Latest SEER Incidence Year]
+RETURN
+CALCULATE (
+    AVERAGE ( real_world_seer_trends[Incidence_SEER8_Observed] ),
+    real_world_seer_trends[Year] = MaxYear
+)
+
+Latest US Death Year =
+CALCULATE (
+    MAX ( real_world_seer_trends[Year] ),
+    NOT ISBLANK ( real_world_seer_trends[US_Death_Rate_Observed] )
+)
+
+Latest US Death Rate =
+VAR MaxYear = [Latest US Death Year]
+RETURN
+CALCULATE (
+    AVERAGE ( real_world_seer_trends[US_Death_Rate_Observed] ),
+    real_world_seer_trends[Year] = MaxYear
+)
+
+Latest 5Yr Survival Pct =
+VAR MaxYear =
+    CALCULATE (
+        MAX ( real_world_seer_trends[Year] ),
+        NOT ISBLANK ( real_world_seer_trends[Survival_5Yr_Pct_Observed] )
+    )
+RETURN
+CALCULATE (
+    AVERAGE ( real_world_seer_trends[Survival_5Yr_Pct_Observed] ),
+    real_world_seer_trends[Year] = MaxYear
+)
+
+Localized Stage 5Yr Survival =
+CALCULATE (
+    AVERAGE ( real_world_stage_survival[Five_Year_Relative_Survival_Pct] ),
+    LEFT ( real_world_stage_survival[Stage], 9 ) = "Localized"
+)
+
+Distant Stage 5Yr Survival =
+CALCULATE (
+    AVERAGE ( real_world_stage_survival[Five_Year_Relative_Survival_Pct] ),
+    LEFT ( real_world_stage_survival[Stage], 7 ) = "Distant"
+)
+
+Country Latest Mortality Year =
+MAX ( real_world_country_mortality[Year] )
+
+Country Latest Mortality Rate =
+VAR LatestYr = [Country Latest Mortality Year]
+RETURN
+CALCULATE (
+    AVERAGE ( real_world_country_mortality[Death_Rate_Per_100k_Women] ),
+    real_world_country_mortality[Year] = LatestYr
+)
+
+Countries Tracked Count =
+DISTINCTCOUNT ( real_world_country_mortality[Country_or_Region] )
+
+
+/* --- 6. INDIA & GLOBAL IARC / NCDIR MEASURES --- */
+
+India GLOBOCAN Incidence 2024 =
+CALCULATE (
+    SUM ( real_world_globocan_2024[Incidence_Cases] ),
+    real_world_globocan_2024[Country] = "India"
+)
+
+India GLOBOCAN Mortality 2024 =
+CALCULATE (
+    SUM ( real_world_globocan_2024[Mortality_Deaths] ),
+    real_world_globocan_2024[Country] = "India"
+)
+
+India GLOBOCAN ASIR 2024 =
+CALCULATE (
+    AVERAGE ( real_world_globocan_2024[Incidence_ASR_Per_100k] ),
+    real_world_globocan_2024[Country] = "India"
+)
+
+India GLOBOCAN ASMR 2024 =
+CALCULATE (
+    AVERAGE ( real_world_globocan_2024[Mortality_ASR_Per_100k] ),
+    real_world_globocan_2024[Country] = "India"
+)
+
+India 5Yr Prevalence 2024 =
+CALCULATE (
+    SUM ( real_world_globocan_2024[Prevalence_5Yr_Cases] ),
+    real_world_globocan_2024[Country] = "India"
+)
+
+Selected Indicator Value =
+AVERAGE ( real_world_country_year_indicators[Value] )
+
+Selected Indicator Observation Count =
+COUNTROWS ( real_world_country_year_indicators )
+
+India Top PBCR AAR =
+MAX ( real_world_india_pbcr_2012_2016[Age_Adjusted_Rate_AAR] )
+

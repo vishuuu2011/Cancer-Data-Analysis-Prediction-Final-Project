@@ -1,0 +1,13 @@
+Model,Actual_Label,Predicted_Label,Outcome_Type,Case_Count
+Logistic Regression,Benign,Benign,True Negative (TN),71
+Logistic Regression,Benign,Malignant,False Positive (FP),1
+Logistic Regression,Malignant,Benign,False Negative (FN),3
+Logistic Regression,Malignant,Malignant,True Positive (TP),39
+Decision Tree,Benign,Benign,True Negative (TN),70
+Decision Tree,Benign,Malignant,False Positive (FP),2
+Decision Tree,Malignant,Benign,False Negative (FN),5
+Decision Tree,Malignant,Malignant,True Positive (TP),37
+Random Forest,Benign,Benign,True Negative (TN),72
+Random Forest,Benign,Malignant,False Positive (FP),0
+Random Forest,Malignant,Benign,False Negative (FN),3
+Random Forest,Malignant,Malignant,True Positive (TP),39

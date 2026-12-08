@@ -1,0 +1,206 @@
+Country,ISO_Code,Year,Five_Year_Net_Survival_Pct,Source,Source_URL,Retrieved_Date
+GLOBAL,GLOBAL,2021,77.77,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+AFR,AFR,2021,39.05,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+AMR,AMR,2021,88.51,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+EMR,EMR,2021,61.03,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+EUR,EUR,2021,84.01,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+SEAR,SEAR,2021,66.32,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+WPR,WPR,2021,81.15,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+WB_HI,WB_HI,2021,87.3,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+WB_LI,WB_LI,2021,41.86,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+WB_LMI,WB_LMI,2021,60.1,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+WB_UMI,WB_UMI,2021,78.66,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Afghanistan,AFG,2021,42.31,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Angola,AGO,2021,44.89,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Albania,ALB,2021,79.06,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Andorra,AND,2021,90.66,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+United Arab Emirates,ARE,2021,80.71,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Argentina,ARG,2021,84.9,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Armenia,ARM,2021,77.12,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Antigua and Barbuda,ATG,2021,88.16,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Australia,AUS,2021,90.83,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Austria,AUT,2021,86.87,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Azerbaijan,AZE,2021,74.27,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Burundi,BDI,2021,31.49,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Belgium,BEL,2021,91.5,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Benin,BEN,2021,33.27,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Burkina Faso,BFA,2021,36.25,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Bangladesh,BGD,2021,60.34,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Bulgaria,BGR,2021,80.13,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Bahrain,BHR,2021,73.71,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Bahamas,BHS,2021,84.05,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Bosnia and Herzegovina,BIH,2021,82.41,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Belarus,BLR,2021,79.66,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Belize,BLZ,2021,62.22,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Bolivia (Plurinational State of),BOL,2021,75.83,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Brazil,BRA,2021,90.34,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Barbados,BRB,2021,86.95,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Brunei Darussalam,BRN,2021,80.43,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Bhutan,BTN,2021,45.35,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Botswana,BWA,2021,60.04,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Central African Republic,CAF,2021,24.64,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Canada,CAN,2021,89.28,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Switzerland,CHE,2021,88.92,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Chile,CHL,2021,80.66,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+China,CHN,2021,80.46,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Cote d'Ivoire,CIV,2021,36.76,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Cameroon,CMR,2021,44.46,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Democratic Republic of the Congo,COD,2021,32.31,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Congo,COG,2021,38.41,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Cook Islands,COK,2021,59.63,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Colombia,COL,2021,83.28,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Comoros,COM,2021,37.62,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Cabo Verde,CPV,2021,50.47,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Costa Rica,CRI,2021,86.84,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Cuba,CUB,2021,78.21,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Cyprus,CYP,2021,91.83,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Czechia,CZE,2021,83.44,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Germany,DEU,2021,87.62,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Djibouti,DJI,2021,35.96,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Dominica,DMA,2021,63.36,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Denmark,DNK,2021,91.03,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Dominican Republic,DOM,2021,82.7,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Algeria,DZA,2021,45.83,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Ecuador,ECU,2021,80.55,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Egypt,EGY,2021,65.12,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Eritrea,ERI,2021,37.14,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Spain,ESP,2021,87.61,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Estonia,EST,2021,82.07,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Ethiopia,ETH,2021,43.33,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Finland,FIN,2021,91.42,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Fiji,FJI,2021,48.4,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+France,FRA,2021,88.41,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Micronesia (Federated States of),FSM,2021,43.36,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Gabon,GAB,2021,62.61,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+United Kingdom,GBR,2021,87.84,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Georgia,GEO,2021,78.43,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Ghana,GHA,2021,48.98,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Guinea,GIN,2021,30.7,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Gambia,GMB,2021,35.41,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Guinea-Bissau,GNB,2021,31.0,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Equatorial Guinea,GNQ,2021,51.15,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Greece,GRC,2021,88.05,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Grenada,GRD,2021,62.98,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Guatemala,GTM,2021,77.29,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Guyana,GUY,2021,64.55,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Honduras,HND,2021,78.49,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Croatia,HRV,2021,79.31,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Haiti,HTI,2021,52.81,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Hungary,HUN,2021,82.5,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Indonesia,IDN,2021,73.6,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+India,IND,2021,65.74,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Ireland,IRL,2021,87.3,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Iran (Islamic Republic of),IRN,2021,54.17,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Iraq,IRQ,2021,61.47,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Iceland,ISL,2021,89.24,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Israel,ISR,2021,90.43,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Italy,ITA,2021,86.8,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Jamaica,JAM,2021,81.45,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Jordan,JOR,2021,72.69,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Japan,JPN,2021,91.65,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Kazakhstan,KAZ,2021,82.9,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Kenya,KEN,2021,43.43,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Kyrgyzstan,KGZ,2021,66.46,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Cambodia,KHM,2021,64.5,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Kiribati,KIR,2021,43.66,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Saint Kitts and Nevis,KNA,2021,62.95,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Republic of Korea,KOR,2021,88.63,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Kuwait,KWT,2021,77.3,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Lao People's Democratic Republic,LAO,2021,59.65,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Lebanon,LBN,2021,77.56,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Liberia,LBR,2021,35.14,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Libya,LBY,2021,69.52,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Saint Lucia,LCA,2021,63.68,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Sri Lanka,LKA,2021,77.15,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Lesotho,LSO,2021,26.6,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Lithuania,LTU,2021,77.66,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Luxembourg,LUX,2021,87.67,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Latvia,LVA,2021,86.65,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Morocco,MAR,2021,66.45,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Monaco,MCO,2021,94.0,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Republic of Moldova,MDA,2021,70.23,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Madagascar,MDG,2021,43.5,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Maldives,MDV,2021,77.52,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Mexico,MEX,2021,81.24,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Marshall Islands,MHL,2021,48.68,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+North Macedonia,MKD,2021,78.81,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Mali,MLI,2021,41.16,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Malta,MLT,2021,89.27,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Myanmar,MMR,2021,62.84,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Montenegro,MNE,2021,82.68,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Mongolia,MNG,2021,78.6,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Mozambique,MOZ,2021,38.16,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Mauritania,MRT,2021,59.52,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Mauritius,MUS,2021,84.49,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Malawi,MWI,2021,41.58,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Malaysia,MYS,2021,71.71,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Namibia,NAM,2021,53.54,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Niger,NER,2021,39.59,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Nigeria,NGA,2021,27.7,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Nicaragua,NIC,2021,79.2,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Niue,NIU,2021,54.7,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Netherlands (Kingdom of the),NLD,2021,88.78,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Norway,NOR,2021,91.02,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Nepal,NPL,2021,61.6,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Naoero,NRU,2021,42.21,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+New Zealand,NZL,2021,89.11,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Oman,OMN,2021,73.59,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Pakistan,PAK,2021,59.02,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Panama,PAN,2021,86.39,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Peru,PER,2021,85.8,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Philippines,PHL,2021,69.49,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Palau,PLW,2021,53.07,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Papua New Guinea,PNG,2021,63.02,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Poland,POL,2021,79.31,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Democratic People's Republic of Korea,PRK,2021,66.94,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Portugal,PRT,2021,90.06,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Paraguay,PRY,2021,79.43,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Qatar,QAT,2021,82.69,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Romania,ROU,2021,79.7,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Russian Federation,RUS,2021,71.78,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Rwanda,RWA,2021,48.4,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Saudi Arabia,SAU,2021,69.96,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Sudan,SDN,2021,49.72,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Senegal,SEN,2021,52.63,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Singapore,SGP,2021,83.5,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Solomon Islands,SLB,2021,49.41,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Sierra Leone,SLE,2021,33.75,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+El Salvador,SLV,2021,81.27,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+San Marino,SMR,2021,67.1,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Somalia,SOM,2021,29.89,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Serbia,SRB,2021,79.78,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+South Sudan,SSD,2021,38.56,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Sao Tome and Principe,STP,2021,39.61,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Suriname,SUR,2021,84.01,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Slovakia,SVK,2021,77.04,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Slovenia,SVN,2021,86.3,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Sweden,SWE,2021,92.52,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Eswatini,SWZ,2021,30.58,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Seychelles,SYC,2021,56.93,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Syrian Arab Republic,SYR,2021,61.36,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Chad,TCD,2021,32.06,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Togo,TGO,2021,42.29,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Thailand,THA,2021,77.55,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Tajikistan,TJK,2021,63.29,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Turkmenistan,TKM,2021,73.4,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Timor-Leste,TLS,2021,48.41,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Tonga,TON,2021,49.23,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Trinidad and Tobago,TTO,2021,85.3,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Tunisia,TUN,2021,73.49,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Türkiye,TUR,2021,84.45,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Tuvalu,TUV,2021,49.03,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+United Republic of Tanzania,TZA,2021,46.55,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Uganda,UGA,2021,37.58,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Ukraine,UKR,2021,77.19,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Uruguay,URY,2021,83.85,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+United States,USA,2021,90.94,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Uzbekistan,UZB,2021,67.6,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Saint Vincent and the Grenadines,VCT,2021,60.84,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Venezuela (Bolivarian Republic of),VEN,2021,82.91,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Viet Nam,VNM,2021,76.63,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Vanuatu,VUT,2021,45.98,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Samoa,WSM,2021,52.13,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Yemen,YEM,2021,45.19,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+South Africa,ZAF,2021,54.36,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Zambia,ZMB,2021,44.75,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
+Zimbabwe,ZWE,2021,47.18,WHO Global Health Observatory (CANCERSURVIVAL_BREASTCANCER),https://www.who.int/data/gho,2026-12-08
